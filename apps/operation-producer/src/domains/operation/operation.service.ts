@@ -1,9 +1,9 @@
 import { Injectable } from '@nestjs/common';
 import { InjectQueue } from '@nestjs/bullmq';
-import { BullMqOperationEnum } from '../../../../../libs/types/src';
+import { BullMqOperationEnum } from '@app/types';
 import { Queue } from 'bullmq';
 import { CryptoUtil } from '../../infrastructure/utils/crypto-util/crypto.util';
-import { OperationCreateDto } from '../../../../../libs/types/src/dtos';
+import { OperationCreateDto } from '@app/types/dtos';
 import { OperationCreateResponseDto } from './dtos/operation-create-response.dto';
 
 @Injectable()

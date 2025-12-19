@@ -1,11 +1,10 @@
-import { Test, TestingModule } from '@nestjs/testing';
-import { OperationService } from './operation.service';
-import { OperationCreateDto } from '../../../../../libs/types/src/dtos';
-import { OperationCreateResponseDto } from './dtos/operation-create-response.dto';
-import { Logger } from '@nestjs/common';
-import { getQueueToken } from '@nestjs/bullmq';
-import { BullMqOperationEnum } from '../../../../../libs/types/src';
-import { CryptoUtil } from '../../infrastructure/utils/crypto-util/crypto.util';
+import {Test, TestingModule} from '@nestjs/testing';
+import {OperationService} from './operation.service';
+import {OperationCreateDto} from '@app/types/dtos';
+import {Logger} from '@nestjs/common';
+import {getQueueToken} from '@nestjs/bullmq';
+import {BullMqOperationEnum} from '@app/types';
+import {CryptoUtil} from '../../infrastructure/utils/crypto-util/crypto.util';
 
 describe('OperationService', () => {
   let service: OperationService;

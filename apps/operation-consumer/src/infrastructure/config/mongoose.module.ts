@@ -1,7 +1,7 @@
 import {Module} from '@nestjs/common';
 import {ConfigModule, ConfigService} from '@nestjs/config';
 import {MongooseModule} from "@nestjs/mongoose";
-import {ConfigEnum} from "../../../../../libs/types/src";
+import {ConfigEnum} from "@app/types";
 
 @Module({
     imports: [
