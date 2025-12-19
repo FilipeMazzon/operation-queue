@@ -1,0 +1,4 @@
+export enum NatsSubjects {
+  OPERATION_CREATE = 'OPERATION_CREATE',
+  OPERATION_GET_BY_ID = 'OPERATION_GET_BY_ID',
+}

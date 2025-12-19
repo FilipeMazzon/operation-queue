@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/operation-producer/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/operation-producer/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/operation-producer",
+  "projects": {
+    "operation-producer": {
+      "type": "application",
+      "root": "apps/operation-producer",
+      "entryFile": "main",
+      "sourceRoot": "apps/operation-producer/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/operation-producer/tsconfig.app.json"
+      }
+    },
+    "operation-consumer": {
+      "type": "application",
+      "root": "apps/operation-consumer",
+      "entryFile": "main",
+      "sourceRoot": "apps/operation-consumer/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/operation-consumer/tsconfig.app.json"
+      }
+    },
+    "repositories": {
+      "type": "library",
+      "root": "libs/repositories",
+      "entryFile": "index",
+      "sourceRoot": "libs/repositories/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/repositories/tsconfig.lib.json"
+      }
+    },
+    "types": {
+      "type": "library",
+      "root": "libs/types",
+      "entryFile": "index",
+      "sourceRoot": "libs/types/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/types/tsconfig.lib.json"
+      }
+    }
+  }
+}

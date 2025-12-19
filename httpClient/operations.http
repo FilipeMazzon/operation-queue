@@ -1,0 +1,11 @@
+### GET request to example server
+POST {{host}}v1/operations
+Content-Type: application/json
+
+{
+  "external_id": "12345",
+  "amount": 210.75,
+  "currency": "USD"
+}
+
+###
